@@ -1,0 +1,23 @@
+*{
+    background-color: #c3bfe3 ;
+    text-align: center;
+}
+.marksheet {
+        width: 350px;
+        padding: 20px;
+        margin: 20px auto;
+        border: 2px solid #000;
+        border-radius: 10px;
+        font-family: Arial;
+        background-color: #36a89c;
+    }
+    .title {
+        text-align: center;
+        margin-bottom: 20px;
+        background-color: #36a89c;
+    }
+    .row {
+        display: flex;
+        justify-content: space-between;
+        margin: 5px 0;
+    }
